@@ -20,3 +20,12 @@
 `01:00.0 VGA compatible controller: NVIDIA Corporation GP104M [GeForce GTX 1070 Mobile] (rev ff)`\
 `02:00.0 Network controller: Intel Corporation Wireless-AC 9260 (rev 29)`\
 `03:00.0 Non-Volatile memory controller: Samsung Electronics Co Ltd Device a808`\
+
+## lsusb
+`Bus 002 Device 001: ID 1d6b:0003 Linux Foundation 3.0 root hub`\
+`Bus 001 Device 005: ID 1532:0233 Razer USA, Ltd`\
+`Bus 001 Device 004: ID 1bcf:2c9a Sunplus Innovation Technology Inc.`\
+`Bus 001 Device 003: ID 8087:0025 Intel Corp.`\
+`Bus 001 Device 002: ID 1532:0044 Razer USA, Ltd Mamba Chroma (Wired)`\
+`Bus 001 Device 001: ID 1d6b:0002 Linux Foundation 2.0 root hub`\
+
